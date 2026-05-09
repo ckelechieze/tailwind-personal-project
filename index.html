@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind Project</title>
+    <link rel="stylesheet" href="./css/output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body class="bg-dark-blue py-4 md:px-8">
+    <header>
+        <nav class="flex items-center justify-between bg-dark-blue border-b border-gray-700 py-2">
+           <!--heading/logo--> 
+           <div class="flex items-center gap-2">
+                <span class="bg-light-blue w-10 h-10 flex items-center justify-center rounded-lg p-4">
+                 <i class="fa-solid fa-bolt text-white text-xl"></i>
+                </span>
+                <h1 class="text-white text-3xl">Nexus</h1>
+           </div>
+
+           <div class="relative">
+           <!--Hidden checkbox for mobile menu-->
+           <input type="checkbox" id="menu-toggle" class="hidden peer">
+
+           <!--Hamburger menu-->
+           <label for="menu-toggle" class="md:hidden text-white text-2xl">
+               <i class="fa-solid fa-bars"></i>
+           </label>
+
+            <!--Mobile Menu-items-->
+            <ul class="md:hidden text-white text-2xl py-2 hidden peer-checked:flex flex-col gap-4 absolute right-2 top-12 border-l border-gray-700 bg-dark-blue w-34 p-2">
+                <li class="hover:text-light-blue"><a href="#">Home</a></li>
+                <li class="hover:text-light-blue"><a href="#">Services</a></li>
+                <li class="hover:text-light-blue"><a href="#">About</a></li>
+                <li class="hover:text-light-blue"><a href="#">Contact</a></li>
+                <li><button class="text-white bg-light-blue text-xl py-2 px-2 rounded-sm">Get Started</button></li>
+            </ul>
+           </div>
+
+         <!--Desktop Menu-items-->
+         <div class="hidden md:flex items-center justify-between gap-4">
+           <div>
+            <ul class="hidden text-white text-2xl md:flex items-center gap-4">
+                <li class="hover:text-light-blue"><a href="#">Home</a></li>
+                <li class="hover:text-light-blue"><a href="#">Services</a></li>
+                <li class="hover:text-light-blue"><a href="#">About</a></li>
+                <li class="hover:text-light-blue"><a href="#">Contact</a></li>
+            </ul>
+           </div>
+
+           <!--get-started button-->
+           <button class="hidden md:flex text-white font-bold bg-light-blue text-2xl py-2 px-4 rounded-sm hover:bg-blue-400">Get Started</button>
+         </div>
+        </nav> 
+    </header>
+
+    <!--Hero Section-->
+    <section class="md:flex gap-4 lg:gap-6 items-center justify-between mt-12">
+    <!--Hero-Texts-->
+    <div class="w-100 md:w-200 lg:w-1/2">
+        <h2 class="text-white text-4xl md:text-6xl lg:text-7xl font-bold mt-12">Build Your <span class="text-light-blue">Digital</span> Future</h2>
+        <p class="text-gray-300 text-xl lg:text-3xl mt-4 max-w-lg md:max-w-150 lg:w-full md:text-2xl">Transform your business with cutting-edge solutions that drive growth and innovation in the digital landscape.</p>
+
+        <!--Hero buttons-->
+        <div class="flex gap-12 mt-6 items-center">
+            <button class="bg-light-blue text-white font-bold lg:text-3xl py-2 px-4 rounded-sm hover:bg-blue-800">Start Your Journey</button>
+            <button class="text-white font-bold lg:text-3xl border border-gray-700/80 py-2 px-4 rounded-sm hover:bg-light-blue">Learn More</button>
+        </div>
+    </div>
+
+    <!--Hero Image-->
+    <div class="mt-8">
+        <img src="./images/hero-image.png" alt="Hero Image" class="w-100 h-60 md:w-150 md:h-68 lg:h-90 object-cover rounded-lg">
+    </div>
+    </section>
+
+
+    <!--Services Section-->
+    <section class="bg-blue-shade mt-12 p-6">
+        <!--heading-->
+        <div class="flex flex-col gap-4 items-center mb-6">
+            <h2 class="text-white text-2xl lg:text-3xl font-bold">Our Services</h2>
+            <p class="text-white text-center text-xl md:text-2xl">We provide comprehensive solutions to help your business thrive in the digital age.</p>
+        </div>
+
+        <!--services grid-->
+        <div class="flex flex-col gap-6 md:grid md:grid-cols-3">
+            <div class="flex flex-col gap-4 bg-gray-800 p-6 rounded-lg hover:translate-y-2 hover:bg-gray-700 transition duration-300">
+                <span class="flex items-center justify-center rounded-lg bg-light-blue w-10 h-10"><i class="fa-solid fa-code text-white text-sm"></i></span>
+                <h3 class="text-white text-xl font-bold">Mobile Apps</h3>
+                <p class="text-white">Native and cross-platform mobile applications that deliver exceptional user experiences.</p>
+            </div>
+
+            <div class="flex flex-col gap-4 bg-gray-800 p-6 rounded-lg hover:translate-y-2 hover:bg-gray-700 transition duration-300">
+                <span class="flex items-center justify-center rounded-lg bg-green w-10 h-10"><i class="fa-solid fa-mobile-button text-white text-sm"></i></span>
+                <h3 class="text-white text-xl font-bold">Web Development</h3>
+                <p class="text-white">Custom websites and web applications built with modern technologies for optimal perfomance.</p>
+            </div>
+
+            <div class="flex flex-col gap-4 bg-gray-800 p-6 rounded-lg hover:translate-y-2 hover:bg-gray-700 transition duration-300">
+                <span class="flex items-center justify-center rounded-lg bg-purple w-10 h-10"><i class="fa-solid fa-chart-line text-white text-sm"></i></span>
+                <h3 class="text-white text-xl font-bold">Digital Marketing</h3>
+                <p class="text-white">Strategic marketing campaingns that boost your online presence and drive conversions.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!--About section-->
+    <section class="bg-blue-shade text-white mt-12 mb-12 p-4 md:flex gap-4 md:items-center md:justify-center">
+        <!--section image-->
+        <img class="rounded-lg md:w-1/2 md:h-85" src="./images/about-image.png" alt="board-members">
+
+        <!--section texts-->
+        <div class="mt-8 flex flex-col gap-2 md:text-2xl md:gap-4 md:w-1/2 md:mt-0">
+            <h2 class="font-bold text-xl text-center md:text-2xl lg:text-4xl">About Nexus</h2>
+            <p class="text-justify text-xl md:text-2xl lg:text-3xl">We are a forward thinking technology company dedicated to helping businesses navigate the digital transformation journey. With years of experience and a passion for innovation, we deliver solutions that matter</p>
+
+            <div class="flex gap-2 items-center justify-between">
+                <p class="flex flex-col gap-2 items-center justify-center text-light-blue font-bold text-xl md:text-2xl lg:text-3xl">150+<span class="text-white font-extralight text-sm md:text-xl">Projects Completed</span></p>
+                <p class="flex flex-col gap-2 items-center justify-center text-green font-bold text-xl md:text-2xl lg:text-3xl">98% <span class="text-white font-extralight text-sm md:text-xl">Client Satisfaction</span></p>
+            </div>
+        </div>
+    </section>
+
+
+    <!--Contact Section-->
+    <section class="bg-form-outer text-white">
+        <!--contact heading-->
+        <div class="text-center">
+            <h2 class="text-2xl font-bold pt-4">Get In Touch</h2>
+            <p class="text-xl md:text-2xl">Ready to start your project? Let's discuss how we can help you achieve your goals</p>
+        </div>
+
+        <!--Main Contact-->
+        <div class="bg-gray-500/20 flex flex-col gap-2 md:px-30 md:flex items-center justify-between mt-4 m-4 md:flex-row md:items-start md:justify-between rounded-lg p-6">
+            <!--socials-->
+            <div class="flex flex-col gap-2 mt-4 md:w-1/2">
+                <p class="flex gap-2"><span class="text-light-blue"><i class="fa-solid fa-envelope"></i></span>ckelechieze@gmail.com</p>
+                <p class="flex gap-2"><span class="text-light-blue"><i class="fa-solid fa-phone"></i></span>+2348111160225</p>
+                <p class="flex gap-2"><span class="text-light-blue"><i class="fa-solid fa-location-dot"></i></span>Ibagwa Ezimo, Enugu</p>
+            </div>
+
+            <!--Form-->
+            <form class="flex flex-col gap-4 mt-4 w-full md:w-1/2">
+                <input class="bg-gray-700 p-3 rounded-lg outline-none" type="text" placeholder="Your Name">
+                <input class="bg-gray-700 p-3 rounded-lg outline-none" type="email" placeholder="Your Email">
+                <textarea class="bg-gray-700 p-3 rounded-lg outline-none" placeholder="Your Message" rows="5"></textarea>
+                <button class="bg-light-blue font-bold py-2 px-6 rounded-lg hover:bg-blue-400" type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+
+    <!--Footer-->
+    <footer class="bg-form-outer flex items-center justify-between md:px-6 py-4 mt-12">
+         <div class="flex items-center gap-2">
+                <span class="bg-light-blue h-2 w-2 md:w-5 md:h-5 flex items-center justify-center rounded-lg p-4">
+                 <i class="fa-solid fa-bolt text-white text-xl"></i>
+                </span>
+                <h1 class="text-white text-xl">Nexus</h1>
+           </div>
+
+           <p class="text-white">&copy; 2026 All rights reserved</p>
+
+           <div class="text-gray-500 md:text-2xl">
+            <i class="fa-brands fa-square-facebook hover:text-blue-500"></i>
+            <i class="fa-brands fa-square-whatsapp hover:text-green-500"></i>
+            <i class="fa-brands fa-instagram hover:text-purple-500"></i>
+           </div>
+
+    </footer>
+</body>
+
+</html>
